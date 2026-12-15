@@ -1,3 +1,5 @@
+![](sharkny-land.gif)
+
 ---
 
 # 🎬 Sharkny Land | اپلیکیشن کشف دنیای سینما
